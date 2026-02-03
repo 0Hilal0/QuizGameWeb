@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(/images/background-image.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 10px 40px 50px rgba(0, 0, 0, 0.6);
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    position: relative;
+}
+
+.screen {
+    display: none;
+    padding: 2rem;
+    text-align: center;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* Start */
+#startScreen h1 {
+    color: darkmagenta;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+#startScreen button {
+    font-size: 2rem;
+    padding: 20px 40px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+#startScreen button:hover {
+    cursor: pointer;
+    background-color: darkmagenta;
+    color: white;
+    box-shadow: 0px 40px 50px rgba(0, 0, 0, 0.6);
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+/* Select quiz */
+#selectQuizScreen h1 {
+    color: darkmagenta;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.quiz-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1rem 0;
+}
+
+#selectQuizScreen .quiz-list button {
+    font-size: 1.5rem;
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+#selectQuizScreen .quiz-list button:hover {
+    cursor: pointer;
+    background-color: darkmagenta;
+    color: white;
+    box-shadow: 0px 40px 50px rgba(0, 0, 0, 0.6);
+    transition: 0.3s ease;
+}
+
+#backToStartButton {
+    font-size: 1rem;
+    width: 100%;
+    padding: 10px;
+    margin-top: 0.5rem;
+    border-radius: 20px;
+}
+
+#backToStartButton:hover {
+    cursor: pointer;
+    background-color: darkmagenta;
+    color: white;
+    transition: 0.3s ease;
+}
+
+/* Quiz */
+#quizScreen h2 {
+    color: darkmagenta;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+#quizScreen .answers button {
+    font-size: 1.5rem;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 20px;
+}
+
+#quizScreen .answers button:hover {
+    cursor: pointer;
+    background-color: darkmagenta;
+    color: white;
+    box-shadow: 0px 40px 50px rgba(0, 0, 0, 0.6);
+    transition: 0.3s ease;
+}
+
+.answers button.correct {
+    background-color: green;
+    color: white;
+}
+
+.answers button.incorrect {
+    background-color: red;
+    color: white;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+#questionAmount, #scoreText {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+
+/* Result */
+#resultScreen h1 {
+    color: darkmagenta;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+#resultText {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+#restartButton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.5rem;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 20px;
+}
+
+#restartButton:hover {
+    cursor: pointer;
+    background-color: darkmagenta;
+    color: white;
+    transition: 0.3s ease;
+}

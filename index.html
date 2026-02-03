@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Corner</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="main">
+
+        <div class="screen active" id="startScreen">
+            <h1>Welcome to</h1>
+            <h1>the</h1>
+            <h1>Quiz Corner!</h1>
+
+            <button id="startButton">Start Quiz</button>
+        </div>
+
+        <div class="screen" id="selectQuizScreen">
+            <h1>Select Quiz</h1>
+
+            <div class="quiz-list">
+                <button id="chooseQuiz0" type="button">Quiz 1</button>
+                <button id="chooseQuiz1" type="button">Quiz 2</button>
+                <button id="chooseQuiz2" type="button">Quiz 3</button>
+            </div>
+
+            <button id="backToStartButton" type="button">Back</button>
+        </div>
+
+        <div class="screen" id="quizScreen">
+            <div class="questionBox">
+                <h2 id="questionText">Question here</h2>
+            </div>
+
+            <div class="answers" id="answers">
+                <button class="answerBtn" id="answer1" type="button">Answer 1</button>
+                <button class="answerBtn" id="answer2" type="button">Answer 2</button>
+                <button class="answerBtn" id="answer3" type="button">Answer 3</button>
+                <button class="answerBtn" id="answer4" type="button">Answer 4</button>
+            </div>
+
+            <div class="info">
+                <p id="questionAmount">Question: <span id="questionNum">1</span> of <span id="totalQuestions">1</span></p>
+                <p id="scoreText">Score: 0</p>
+            </div>
+        </div>
+
+        <div class="screen" id="resultScreen">
+            <h1>Your results</h1>
+
+            <div class="resultBox">
+                <p id="resultText">
+                    Your score is: <span id="finalScore">0</span> out of <span id="totalScore">0</span>
+                </p>
+            </div>
+
+            <button id="restartButton" type="button">Play Again!</button>
+        </div>
+
+    </div>
+</body>
+</html>
